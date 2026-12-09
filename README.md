@@ -1,5 +1,9 @@
 # 🚀 From Code to Pokémon: How Modern LLMs Are Being Tested in Fun, Surprising Ways
 
+<p align="center">
+  <img src="docs/assets/project-banner.svg" width="880" alt="LLMs Beyond Benchmarks: A 2025 look at AI tests in games, coding and reasoning">
+</p>
+
 Welcome to this repo! In this post, we explore how **modern Large Language Models (LLMs)** like Claude 3.7 and IBM Granite 3.2 are being tested, used, and evaluated through real-life scenarios — not just boring benchmarks. Whether you're an AI hobbyist, developer, or just curious, this guide gives you an easy-to-understand overview of how these cutting-edge models are being applied in gaming, reasoning, and coding.
 
 ---
